@@ -1,0 +1,6 @@
+New-Item -ItemType Directory -Force -Path dataset | Out-Null
+
+@"
+case_id,campaign_id,as_of,budget_usd,prompt
+CASE_001,CAMP_001,2026-12-01T12:00:00Z,5000,"Allocate budget to maximize fulfilled orders while keeping return rate <= 8%."
+"@ | Out-File -FilePath dataset\marketing_requests.csv -Encoding utf8
